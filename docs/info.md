@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+This works by using a combonation of and, or, xor, and not gates in order to convert the signal.
 
 ## How to test
 
-Explain how to use your project
+Changing the inputs provides a different signal.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+
