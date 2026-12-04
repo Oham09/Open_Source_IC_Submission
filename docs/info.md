@@ -17,4 +17,4 @@ Changing the inputs provides a different signal.
 
 ## External hardware
 
-
+None
